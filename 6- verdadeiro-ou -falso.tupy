@@ -1,0 +1,15 @@
+logico a
+logico b
+
+ler (a)
+ler (b)
+
+se (a==verdadeiro) e (b==verdadeiro):
+    escrever ("Todos os valores informados são verdadeiros") 
+    
+    
+senão se (a== falso) e (b==falso):
+    escrever ("Todos os valores informados são falsos")
+        
+senão: 
+    escrever("Os valores são diferentes")

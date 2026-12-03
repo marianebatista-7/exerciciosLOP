@@ -1,0 +1,8 @@
+inteiro numero
+ler (numero)
+
+se (numero mod 3 !=0) e (numero mod 5!=0):
+    escrever("Não é multiplo")
+    
+senão:
+    ("É multiplo de 3 e 5")

@@ -1,0 +1,12 @@
+inteiro a
+
+ler (a)
+
+se(a >=0):
+  a <- a*2
+  escrever ("O número digitado é  positivo maior que o dobro", resultado)
+
+senão:  
+ a <- a*3
+ escrever ("O número digitado é negativo triplo", resultado)
+    

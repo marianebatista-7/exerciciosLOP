@@ -1,0 +1,13 @@
+inteiro a
+inteiro b
+
+ler (a)
+
+se a mod 2!= 1:
+    b <- a + 8
+    escrever ("O valor e par"+a)    
+    
+    
+senão: 
+    b <- a + 5
+    escrever ("O valor é impar"+a)
